@@ -423,14 +423,6 @@ Amazon Web Services<br/>
 
 ---
 
-## 📜 Other Certifications
-
-- SQL Advanced — HackerRank
-- Flask Master Class — Udemy
-
----
-
-
 ## 📊 GitHub Analytics
 
 <div align="center">
