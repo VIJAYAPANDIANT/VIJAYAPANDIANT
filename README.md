@@ -380,49 +380,6 @@ instant results and interactive audience engagement.
 
 ---
 
-
----
-
-## 🏆 Certifications & Achievements
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-<h2>🏆</h2>
-<b>Build Fast with AI 2026</b><br/>
-Winner – AI Build Challenge<br/>
-<sub>Certificate of Excellence</sub><br/>
-<sub>DecisionLens AI</sub>
-</td>
-<td align="center" width="50%">
-<h2>🥇</h2>
-<b>Industry–Institution Summit 8.0</b><br/>
-1st Prize – Project Challenge<br/>
-<sub>IoT Railway Track Monitoring System</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<h2>🧠</h2>
-<b>Competitive Programming</b><br/>
-500+ DSA Problems Solved<br/>
-<sub>#5 GeeksforGeeks Institute Rank</sub>
-</td>
-<td align="center" width="50%">
-<h2>☁️</h2>
-<b>AWS Certified AI Practitioner</b><br/>
-Amazon Web Services<br/>
-<sub>AIF-C01 | November 2026</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
