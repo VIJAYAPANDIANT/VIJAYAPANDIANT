@@ -421,11 +421,14 @@ instant results and interactive audience engagement.
 
 ---
 
+
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=VIJAYAPANDIANT&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=2&column=6" width="100%" alt="GitHub Trophies"/>
+<img src="https://img.shields.io/badge/GitHub-Open_Source_Contributor-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Consistency-Code_Every_Day-2ea44f?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Developer-Problem_Solver-blue?style=for-the-badge&logo=leetcode"/>
 
 </div>
 
