@@ -423,9 +423,9 @@ instant results and interactive audience engagement.
 
 ## 🏆 GitHub Achievements
 
-<div align="center"> 
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=VIJAYAPANDIANT&theme=radical&no-frame=true&no-bg=true&margin-w=15&row=2&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=VIJAYAPANDIANT&theme=algolia&no-frame=true&no-bg=true&margin-w=10&row=2&column=6" width="100%" alt="GitHub Trophies"/>
 
 </div>
 
