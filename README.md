@@ -79,10 +79,10 @@
             <img src="https://skillicons.dev/icons?i=mysql" width="55" height="55" alt="MySQL" />
             <br>MySQL
         </td>
-        <td align="center" width="90">
-            <img src="https://img.shields.io/badge/API-REST-009688?style=for-the-badge" width="65" alt="REST API" />
-            <br>REST API
-        </td>
+       <td align="center" width="90">
+           <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" width="75" alt="REST API" />
+           <br>REST API
+      </td>
         <td align="center" width="90">
             <img src="https://skillicons.dev/icons?i=postman" width="55" height="55" alt="Postman" />
             <br>Postman
