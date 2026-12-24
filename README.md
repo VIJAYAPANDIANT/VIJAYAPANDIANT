@@ -60,15 +60,15 @@
             <br>Java
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/python-icon.svg" width="55" height="55" alt="Python" />
+            <img src="https://skillicons.dev/icons?i=python" width="55" height="55" alt="Python" />
             <br>Python
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/react-icon.svg" width="55" height="55" alt="React" />
+            <img src="https://skillicons.dev/icons?i=react" width="55" height="55" alt="React" />
             <br>React
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/js-icon.svg" width="55" height="55" alt="JavaScript" />
+            <img src="https://skillicons.dev/icons?i=js" width="55" height="55" alt="JavaScript" />
             <br>JavaScript
         </td>
         <td align="center" width="90">
@@ -76,11 +76,11 @@
             <br>Spring Boot
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="55" height="55" alt="MySQL" />
+            <img src="https://skillicons.dev/icons?i=mysql" width="55" height="55" alt="MySQL" />
             <br>MySQL
         </td>
         <td align="center" width="90">
-            <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="55" height="55" alt="REST API" />
+            <img src="https://img.shields.io/badge/API-REST-009688?style=for-the-badge" width="65" alt="REST API" />
             <br>REST API
         </td>
         <td align="center" width="90">
@@ -125,7 +125,6 @@
 </table>
 
 ---
-
 
 ## 🛠️ Tech Stack
 
