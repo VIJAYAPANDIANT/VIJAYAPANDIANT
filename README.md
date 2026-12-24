@@ -203,13 +203,13 @@
 
 ## 🧠 Currently Learning
 
-📌 **Data Structures & Algorithms** — Building problem-solving skills through core DSA concepts using Java 
+📌 **Data Structures & Algorithms** — Strengthening problem-solving skills through core DSA concepts using Java.
 
-📌 **Full-Stack Development** — Building end-to-end applications with modern backend and frontend technologies  
+📌 **Full-Stack Development** — Building end-to-end applications using modern frontend and backend technologies.
 
-📌 **Backend Excellence** — Deepening expertise in server-side technologies, system design, and scalable architectures  
+📌 **Backend Engineering** — Exploring REST APIs, authentication, system design, and scalable backend architectures.
 
-📌 **AI Integration** — Exploring practical applications of machine learning and AI in production systems  
+📌 **AI Engineering** — Learning Python, Machine Learning, Deep Learning, Generative AI, LLMs, and RAG to build intelligent AI-powered applications.
 
 ---
 
