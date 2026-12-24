@@ -110,8 +110,8 @@
             <br>JWT Authentication
         </td>
         <td align="center" width="90">
-            <img src="https://skillicons.dev/icons?i=vercel" width="55" height="55" alt="Vercel" />
-            <br>Vercel
+          <img src="https://skillicons.dev/icons?i=aws" width="55" height="55" alt="AWS" />
+         <br>AWS
         </td>
         <td align="center" width="90">
             <img src="https://skillicons.dev/icons?i=sqlite" width="55" height="55" alt="SQLite" />
