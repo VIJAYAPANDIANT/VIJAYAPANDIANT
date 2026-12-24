@@ -209,7 +209,7 @@
 
 📌 **Backend Engineering** — Exploring REST APIs, authentication, system design, and scalable backend architectures.
 
-📌 **AI Engineering** — Learning Python, Machine Learning, Deep Learning, Generative AI, LLMs, and RAG to build intelligent AI-powered applications.
+📌 **AI Engineering** — Learning Python, Machine Learning, Deep Learning, Gen AI, LLMs, and RAG to build intelligent AI-powered applications.
 
 ---
 
